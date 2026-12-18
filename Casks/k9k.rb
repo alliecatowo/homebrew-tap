@@ -4,8 +4,8 @@
 # Version and sha256 are rewritten on every release by the update-homebrew job in
 # alliecatowo/k9k, rendered from packaging/homebrew/k9k.rb.tmpl. Do not edit by hand.
 cask "k9k" do
-  version "0.1.1"
-  sha256 "e713e416bd4435b331bdad5b2fad6ed8be1d1123524398161b99c68ebeb56b2b"
+  version "0.2.0"
+  sha256 "e35c76650b15acd3642cffe79a3c10f1ecd3f682c768b0b996512fb63cdbb7d1"
 
   url "https://github.com/alliecatowo/k9k/releases/download/v#{version}/K9k-#{version}-macos-arm64.zip"
   name "K9k"
@@ -17,17 +17,6 @@ cask "k9k" do
 
   app "K9k.app"
 
-  # K9k is ad-hoc signed but not notarized (no paid Apple Developer Program
-  # account behind it yet). Casks quarantine installed apps, so Gatekeeper would
-  # block first launch. Clear the flag for K9k.app only.
-  # TODO(notarization): once releases are notarized and stapled, delete this
-  # postflight block and the caveat below.
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/K9k.app"],
-        writable_paths: ["{{appdir}}/K9k.app"]
-  end
-
   zap trash: [
     "~/Library/Application Support/K9k",
     "~/Library/Caches/com.k9k.app",
@@ -36,11 +25,10 @@ cask "k9k" do
   ]
 
   caveats <<~EOS
-    K9k is ad-hoc signed but not notarized by Apple. This cask clears the
-    com.apple.quarantine flag on #{appdir}/K9k.app so Gatekeeper does not block
-    first launch with "Apple could not verify K9k is free of malware".
-    To see that warning and decide yourself, install from the zip on the
-    Releases page instead:
-      https://github.com/alliecatowo/k9k/releases
+    Until distribution signing credentials are configured, K9k release builds
+    are ad-hoc signed only — they are not Developer ID signed and not notarized
+    by Apple. Do not bypass macOS Gatekeeper or quarantine protections; build
+    and verify locally from source (see Docs/LOCAL_PREVIEW_DEMO.md) until
+    Developer ID signing and notarization are enabled.
   EOS
 end
