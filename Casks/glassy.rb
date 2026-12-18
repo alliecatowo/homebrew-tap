@@ -16,11 +16,11 @@
 cask "glassy" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.6.2"
-  sha256 arm:   "9c69bb527fa041be934b56829a5dbd7f8d5f0dbaaf161324846cd4f5453accdb",
-         intel: "a2a42242c0920574afbf3b55ff057ef643990ba62a8db0d53aa28762cfee5062"
+  version "0.7.0"
+  sha256 arm:   "789ca98ae98dbb57c494615b8da965f6ca603a1442cc25296c7b40d108953f53",
+         intel: "6d29fb11e2b633783e09fc3d60b73701656eca850962f864efb984644f0ae793"
 
-  url "https://github.com/alliecatowo/glassy/releases/download/v0.6.2/glassy-#{version}-macos-#{arch}.dmg"
+  url "https://github.com/alliecatowo/glassy/releases/download/v0.7.0/glassy-#{version}-macos-#{arch}.dmg"
   name "Glassy"
   desc "Fast, minimal GPU-accelerated terminal emulator written in Rust"
   homepage "https://github.com/alliecatowo/glassy"
