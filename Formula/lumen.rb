@@ -7,23 +7,23 @@ class Lumen < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/alliecatowo/lumen/releases/download/v0.6.3/lumen-macos-arm64.tar.gz"
-      sha256 "d0ec8ec13422acd0e5041e9b4c625c812d206232e8affeac956670912f7d0963"
+      url "https://github.com/alliecatowo/lumen/releases/download/v0.7.0/lumen-macos-arm64.tar.gz"
+      sha256 "be8aba22dba95c5de5e5e367dcdd2ef689ef0c54715eb2b62f28986d72b0ace2"
     end
     on_intel do
-      url "https://github.com/alliecatowo/lumen/releases/download/v0.6.3/lumen-macos-x64.tar.gz"
-      sha256 "f029fbbdb3d28287a93c789498b2a25e6e6bfa791550c186fdbb4674bce8a637"
+      url "https://github.com/alliecatowo/lumen/releases/download/v0.7.0/lumen-macos-x64.tar.gz"
+      sha256 "e91a021d6c0dec8ad75db155853fa16dd1b25009ad5ba53ecc82f0eb418c04b5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/alliecatowo/lumen/releases/download/v0.6.3/lumen-linux-arm64.tar.gz"
-      sha256 "317158f43ff198d01e32ef4f54191919f7c37a25dbb573c640a90c2c6926ad46"
+      url "https://github.com/alliecatowo/lumen/releases/download/v0.7.0/lumen-linux-arm64.tar.gz"
+      sha256 "438d6d856f9e22c392c5f22fe828c87ac0b6c953a2b201548139060dd87c3921"
     end
     on_intel do
-      url "https://github.com/alliecatowo/lumen/releases/download/v0.6.3/lumen-linux-x64-musl.tar.gz"
-      sha256 "702ea09b652caa348d199495b99f0b2fbe2640f60f5a05fefcb113c99e57dd97"
+      url "https://github.com/alliecatowo/lumen/releases/download/v0.7.0/lumen-linux-x64-musl.tar.gz"
+      sha256 "245cb00fd3080802494ad8eecf85dd5af5510aa343a1e56023c48a21035fa152"
     end
   end
 
