@@ -4,8 +4,8 @@
 # Version and sha256 are rewritten on every release by the update-homebrew job in
 # alliecatowo/k9k, rendered from packaging/homebrew/k9k.rb.tmpl. Do not edit by hand.
 cask "k9k" do
-  version "0.2.0"
-  sha256 "e35c76650b15acd3642cffe79a3c10f1ecd3f682c768b0b996512fb63cdbb7d1"
+  version "0.2.1"
+  sha256 "d6f7b7d45dcbac4fe5e22dec3e36cd881fd5a5a8c882779bd4017fb090b30671"
 
   url "https://github.com/alliecatowo/k9k/releases/download/v#{version}/K9k-#{version}-macos-arm64.zip"
   name "K9k"
