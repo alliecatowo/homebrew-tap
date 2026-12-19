@@ -5,23 +5,23 @@ class Shoal < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/alliecatowo/shoal/releases/download/v0.2.0/shoal-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "c51ea53df9ffd5f6dbd902d00523a3f64db396a4b23152fe018a69e0f35d8b90"
+      url "https://github.com/alliecatowo/shoal/releases/download/v0.2.1/shoal-v0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "db46f7603dbab17b787f00205bebfddde43efe77b074c12f860e9947a9940bf9"
     end
     on_intel do
-      url "https://github.com/alliecatowo/shoal/releases/download/v0.2.0/shoal-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f3cfc5f631ec57b6f148edb181effcd46dfc4eb4f418a42905ac05ca5b4d221d"
+      url "https://github.com/alliecatowo/shoal/releases/download/v0.2.1/shoal-v0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "5afd63362e38dbe62a16f05ca51ad71c157a42b842339010d778e6b440a60181"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/alliecatowo/shoal/releases/download/v0.2.0/shoal-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3edd356c574120777caa92ed9e8af1e4547b56d187104bbf119a571806bcfa58"
+      url "https://github.com/alliecatowo/shoal/releases/download/v0.2.1/shoal-v0.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0613c2765aa853120f878e9cf10f96d91b20ace243235c87c66f2ca40a5a84f2"
     end
     on_intel do
-      url "https://github.com/alliecatowo/shoal/releases/download/v0.2.0/shoal-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8c2f0e94223ebcaf32147456a182d58af54ec2fb8522910cfc9debdce6510725"
+      url "https://github.com/alliecatowo/shoal/releases/download/v0.2.1/shoal-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2359f267d150ca9053cd30362e337b9f7ba56c297d14042c469a7307bbbd13df"
     end
   end
 
