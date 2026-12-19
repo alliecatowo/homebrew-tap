@@ -1,8 +1,9 @@
 name: CI
 
 on:
+  # No path filter here: "brew style + audit" is a required check, so it has to
+  # report on every pull request. It only audits the files the PR changes.
   pull_request:
-    paths: ["Formula/**", "Casks/**", ".github/workflows/ci.yml"]
   push:
     branches: [main]
     paths: ["Formula/**", "Casks/**", ".github/workflows/ci.yml"]

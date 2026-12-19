@@ -1,5 +1,7 @@
 # homebrew-tap
 
+[![CI](https://github.com/alliecatowo/homebrew-tap/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/homebrew-tap/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Homebrew tap for [alliecatowo](https://github.com/alliecatowo)'s projects.
 
 ```sh
