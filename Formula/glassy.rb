@@ -22,8 +22,8 @@
 class Glassy < Formula
   desc "Fast, minimal GPU-accelerated terminal emulator written in Rust"
   homepage "https://github.com/alliecatowo/glassy"
-  url "https://github.com/alliecatowo/glassy/releases/download/v0.7.0/glassy-0.7.0-src.tar.gz"
-  sha256 "8c9a2cd6f4356c4c2095ccdf7a3f4dccb63e1ae83a6b12039ef075125b1e528c"
+  url "https://github.com/alliecatowo/glassy/releases/download/v0.7.1/glassy-0.7.1-src.tar.gz"
+  sha256 "364c1018cd9d9dd8d5d6813034e97f44a27bac3e53fa29bf3c2eadfbf507b96d"
   license "MIT"
 
   head do
@@ -37,12 +37,12 @@ class Glassy < Formula
   # arch, so those installs never touch the url/sha256 above.
   on_macos do
     on_arm do
-      url "https://github.com/alliecatowo/glassy/releases/download/v0.7.0/glassy-aarch64-macos"
-      sha256 "54598769af74135a95b51e1089f6d49b9f82251a9f34958e6097abcf69fd344a"
+      url "https://github.com/alliecatowo/glassy/releases/download/v0.7.1/glassy-aarch64-macos"
+      sha256 "01441ab99339532e442c0d0bce6c9bc86696de5bfd9c8ff41a4f571a6ad48420"
     end
     on_intel do
-      url "https://github.com/alliecatowo/glassy/releases/download/v0.7.0/glassy-x86_64-macos"
-      sha256 "46bde9feca5325d6d38b446ea213b15f91b9fbc3c9e9ba08257d7371d21f7344"
+      url "https://github.com/alliecatowo/glassy/releases/download/v0.7.1/glassy-x86_64-macos"
+      sha256 "fb81036dc97aed729f151fd5dfe4b1a5c3397ad5c00630f7ba0ee18e50ad4e71"
     end
   end
 
@@ -51,8 +51,8 @@ class Glassy < Formula
     depends_on "fontconfig"
 
     on_intel do
-      url "https://github.com/alliecatowo/glassy/releases/download/v0.7.0/glassy-x86_64-linux"
-      sha256 "602d7e1330b008eaab622ad73fc80b924c16063ab01e40b498a8697609a5ae92"
+      url "https://github.com/alliecatowo/glassy/releases/download/v0.7.1/glassy-x86_64-linux"
+      sha256 "9c82a4056b61cfcdc4757542d250ef4fb752aceb6f96e7947f5d63ca24252da1"
     end
 
     # No prebuilt arm64 Linux binary: build from the source tarball.
