@@ -5,8 +5,8 @@
 # update-homebrew job of .github/workflows/release.yml on every release.
 # Do not edit by hand.
 cask "morbstack" do
-  version "0.1.1-m0"
-  sha256 "6c17656c3ea1153e6b159b136282d53ac3aed16f619687e8b709beb1b9f49bb6"
+  version "0.1.2-m0"
+  sha256 "41191ed66d1ab6675fc1a84a08e6c1a0ce8f8126d4f6c48781dae4c3c7bac8b2"
 
   url "https://github.com/alliecatowo/morbstack/releases/download/v#{version}/Morbstack-#{version}-macos-arm64.zip"
   name "Morbstack"
