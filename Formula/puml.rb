@@ -7,23 +7,23 @@ class Puml < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/alliecatowo/puml/releases/download/v0.2.6/puml-aarch64-apple-darwin.tar.gz"
-      sha256 "bc390e6e2ae97f9bcd9a4b284f6a2d11838eeae692af655e84822caa38aa5d8f"
+      url "https://github.com/alliecatowo/puml/releases/download/v0.3.0/puml-aarch64-apple-darwin.tar.gz"
+      sha256 "bf6f5102c463439f07ce3a4413e8c723c329a1b05626b062f3007633468ad01b"
     end
     on_intel do
-      url "https://github.com/alliecatowo/puml/releases/download/v0.2.6/puml-x86_64-apple-darwin.tar.gz"
-      sha256 "b5bb9d8b39275f6a38810b39ab83671af500cfdb1b9bbc782485997cf39ba4a5"
+      url "https://github.com/alliecatowo/puml/releases/download/v0.3.0/puml-x86_64-apple-darwin.tar.gz"
+      sha256 "61d8ab2d70485ef3d2343cc555e3cf43ee15910b624693f3982553edb141f36e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/alliecatowo/puml/releases/download/v0.2.6/puml-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "72f6554ae71c16c45b0880d55e0ee794d37047570a6c7b124a822032d9218323"
+      url "https://github.com/alliecatowo/puml/releases/download/v0.3.0/puml-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3ca6a63c12a48098fa6c18755a1d9353031c02deeec0c7bd129079ffafe3b203"
     end
     on_intel do
-      url "https://github.com/alliecatowo/puml/releases/download/v0.2.6/puml-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "dbc3af658731daacafb751c05d67fcf76419b5ef143bcafbaaba9548c40a6162"
+      url "https://github.com/alliecatowo/puml/releases/download/v0.3.0/puml-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "10e5ebbd6917da4ca319a53bfe623d02ce5b921b8a634e55baf77162d5e02f95"
     end
   end
 
