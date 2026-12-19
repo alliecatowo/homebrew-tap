@@ -14,6 +14,7 @@ cask "morbstack" do
   homepage "https://github.com/alliecatowo/morbstack"
 
   depends_on arch: :arm64
+  # A bare symbol means "this release or newer" (the comparator defaults to >=).
   depends_on macos: :tahoe
 
   app "Morbstack.app"
