@@ -8,23 +8,23 @@ class TicketMaster < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/alliecatowo/ticket-master/releases/download/v0.1.4/tm-aarch64-apple-darwin.tar.gz"
-      sha256 "d342bca58378c80d68aabd86f2e9a6dba997a4a8b49887a407ce8c5a58493b55"
+      url "https://github.com/alliecatowo/ticket-master/releases/download/v0.2.0/tm-aarch64-apple-darwin.tar.gz"
+      sha256 "4fbb2ab1f7b6a30d06d25019d1b59ed6ca5f15954097d831a8832fd47dd91148"
     end
     on_intel do
-      url "https://github.com/alliecatowo/ticket-master/releases/download/v0.1.4/tm-x86_64-apple-darwin.tar.gz"
-      sha256 "a3bb3afc9ede92fc20c3b8c27385e30792eacc01b11ea216924e22e678244ab4"
+      url "https://github.com/alliecatowo/ticket-master/releases/download/v0.2.0/tm-x86_64-apple-darwin.tar.gz"
+      sha256 "a4faba65b39a2312da7ff2d05a40c69c150b78dd298e9cb144df4167c7f5c519"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/alliecatowo/ticket-master/releases/download/v0.1.4/tm-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "562eed3a862d2348d6e721761807c765628349ea6efcdbcd49df68598e8ad2fe"
+      url "https://github.com/alliecatowo/ticket-master/releases/download/v0.2.0/tm-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "81d614e93e8c6cf21861c3ec2bc1a8e65bea090c6093522e440da446ac652438"
     end
     on_intel do
-      url "https://github.com/alliecatowo/ticket-master/releases/download/v0.1.4/tm-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4bda9a8a1ad836409f61ad4f69d0e6e301017a712ae1f9cfaeaa0718c2443727"
+      url "https://github.com/alliecatowo/ticket-master/releases/download/v0.2.0/tm-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e6e584f5bbb2c0eb7ee0c40543f0a9d78ab8d6dae73d09d95e61bff5d845efd2"
     end
   end
 
