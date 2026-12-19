@@ -5,21 +5,21 @@
 class Alliecode < Formula
   desc "Open-source, model-agnostic AI coding agent"
   homepage "https://github.com/alliecatowo/alliecode"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alliecatowo/alliecode/releases/download/v0.1.0/alliecode_0.1.0_darwin_amd64.tar.gz"
-      sha256 "7090856b8c24e54a6195238f75e2bf6e49b36ab5f395536c7f08d90db4e6ddb7"
+      url "https://github.com/alliecatowo/alliecode/releases/download/v0.1.1/alliecode_0.1.1_darwin_amd64.tar.gz"
+      sha256 "270db724935442bf9ee7cc86d7c684d4603660ace2c8e8b6f76c033bd4a91bd3"
 
       define_method(:install) do
         bin.install "ac"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alliecatowo/alliecode/releases/download/v0.1.0/alliecode_0.1.0_darwin_arm64.tar.gz"
-      sha256 "20e110539fbfe8ab43dc0915c803349340e09c67f46c3d1ca3c061e8df82cbff"
+      url "https://github.com/alliecatowo/alliecode/releases/download/v0.1.1/alliecode_0.1.1_darwin_arm64.tar.gz"
+      sha256 "d2496a5aeea09e79fc34b5896242fa9414e33376afdbf2bd4988eeb7b77efa8a"
 
       define_method(:install) do
         bin.install "ac"
@@ -29,15 +29,15 @@ class Alliecode < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alliecatowo/alliecode/releases/download/v0.1.0/alliecode_0.1.0_linux_amd64.tar.gz"
-      sha256 "9d1148b100df1c014f1130d90c9e07a860b527d9e2d1c24d80405904386a89dc"
+      url "https://github.com/alliecatowo/alliecode/releases/download/v0.1.1/alliecode_0.1.1_linux_amd64.tar.gz"
+      sha256 "9f708d217bdc3c85bf1cd71383ca06ddd5361637af16de06fb5ea8413c5ba931"
       define_method(:install) do
         bin.install "ac"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alliecatowo/alliecode/releases/download/v0.1.0/alliecode_0.1.0_linux_arm64.tar.gz"
-      sha256 "44b27da81a1effa5a0133a2e14700bd5a508559f4eedbc76701e0c3a498b08b8"
+      url "https://github.com/alliecatowo/alliecode/releases/download/v0.1.1/alliecode_0.1.1_linux_arm64.tar.gz"
+      sha256 "f89c2ff20d4f1e9bcaf89a221d100cced430eae1046b4edde29d09da01b20cf9"
       define_method(:install) do
         bin.install "ac"
       end
