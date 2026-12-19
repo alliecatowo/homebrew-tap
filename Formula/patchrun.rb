@@ -5,20 +5,21 @@
 class Patchrun < Formula
   desc "Run any command as a patch before it touches your repo"
   homepage "https://github.com/alliecatowo/patchrun"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alliecatowo/patchrun/releases/download/v0.1.0/patchrun_0.1.0_darwin_amd64.tar.gz"
-      sha256 "0f030c5454821e711b1663d159606afea3294f4be7cf06bad1783d4ac61fee44"
+      url "https://github.com/alliecatowo/patchrun/releases/download/v0.1.1/patchrun_0.1.1_darwin_amd64.tar.gz"
+      sha256 "118e744f5ac3cd503583addc976f972fd580df6381adedccb0861fed0996fcfd"
 
       define_method(:install) do
         bin.install "patchrun"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alliecatowo/patchrun/releases/download/v0.1.0/patchrun_0.1.0_darwin_arm64.tar.gz"
-      sha256 "5dedfe9499cb83fad0531f32efa2d849962802548928c7ac930674892aa30a91"
+      url "https://github.com/alliecatowo/patchrun/releases/download/v0.1.1/patchrun_0.1.1_darwin_arm64.tar.gz"
+      sha256 "ea49b74e2269abb80a480b3afab82bf89858667c4134c706f5f51054ba6d18ac"
 
       define_method(:install) do
         bin.install "patchrun"
@@ -28,15 +29,15 @@ class Patchrun < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alliecatowo/patchrun/releases/download/v0.1.0/patchrun_0.1.0_linux_amd64.tar.gz"
-      sha256 "6f4fcc0480b97bbe73bb7c2313f07300c4bb82940e3d5bed6392fad43875de53"
+      url "https://github.com/alliecatowo/patchrun/releases/download/v0.1.1/patchrun_0.1.1_linux_amd64.tar.gz"
+      sha256 "d4991b8d92b5ab14f5e47f6730cee54df78d931b89104f4b49900e752db725cd"
       define_method(:install) do
         bin.install "patchrun"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alliecatowo/patchrun/releases/download/v0.1.0/patchrun_0.1.0_linux_arm64.tar.gz"
-      sha256 "ac422c6c5d2a7311de0b83fddb198a1b3a79acc6ff850d9fd0bf9aa0ba61902d"
+      url "https://github.com/alliecatowo/patchrun/releases/download/v0.1.1/patchrun_0.1.1_linux_arm64.tar.gz"
+      sha256 "5b8eebc46ee51e93b46b78eacedfa48b1798a40a6b8aa174c14206de5e5c46eb"
       define_method(:install) do
         bin.install "patchrun"
       end
